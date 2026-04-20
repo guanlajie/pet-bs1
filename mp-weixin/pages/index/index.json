@@ -1,0 +1,16 @@
+{
+  "navigationBarTitleText": "首页",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "tn-nav-bar": "/tuniao-ui/components/tn-nav-bar/tn-nav-bar",
+    "tn-tabbar": "/tuniao-ui/components/tn-tabbar/tn-tabbar",
+    "search": "/components/businessCp/search",
+    "card": "/components/common/card",
+    "list_pet_information": "/components/diy/list_pet_information",
+    "list_pet_items": "/components/diy/list_pet_items",
+    "list_menu": "/components/diy/list_menu",
+    "list_article": "/components/diy/list_article",
+    "slide": "/components/common/slide",
+    "notice": "/components/common/notice"
+  }
+}

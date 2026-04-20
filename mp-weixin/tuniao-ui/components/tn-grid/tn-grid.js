@@ -1,0 +1,10 @@
+(global["webpackJsonp"]=global["webpackJsonp"]||[]).push([["tuniao-ui/components/tn-grid/tn-grid"],{"091a":function(t,n,e){"use strict";e.r(n);var r=e("8b5e"),i=e("bc90");for(var c in i)["default"].indexOf(c)<0&&function(t){e.d(n,t,(function(){return i[t]}))}(c);e("c56e");var a=e("f0c5"),u=Object(a["a"])(i["default"],r["b"],r["c"],!1,null,"7a7379bf",null,!1,r["a"],void 0);n["default"]=u.exports},"7cbc":function(t,n,e){"use strict";Object.defineProperty(n,"__esModule",{value:!0}),n.default=void 0;n.default={name:"tn-grid",props:{col:{type:[Number,String],default:3},align:{type:String,default:"left"},hoverClass:{type:String,default:"tn-hover"}},data:function(){return{}},watch:{parentData:function(){this.children.length&&this.children.map((function(t){"function"===typeof t.updateParentData&&t.updateParentData()}))}},created:function(){this.children=[]},computed:{parentData:function(){return[this.hoverClass,this.col,this.border]},gridAlignStyle:function(){switch(this.align){case"left":return"flex-start";case"center":return"center";case"right":return"flex-end";default:return"flex-start"}}},methods:{click:function(t){this.$emit("click",t)}}}},"8b5e":function(t,n,e){"use strict";e.d(n,"b",(function(){return r})),e.d(n,"c",(function(){return i})),e.d(n,"a",(function(){}));var r=function(){var t=this.$createElement;this._self._c},i=[]},bc90:function(t,n,e){"use strict";e.r(n);var r=e("7cbc"),i=e.n(r);for(var c in r)["default"].indexOf(c)<0&&function(t){e.d(n,t,(function(){return r[t]}))}(c);n["default"]=i.a},c56e:function(t,n,e){"use strict";var r=e("eb83"),i=e.n(r);i.a},eb83:function(t,n,e){}}]);
+;(global["webpackJsonp"] = global["webpackJsonp"] || []).push([
+    'tuniao-ui/components/tn-grid/tn-grid-create-component',
+    {
+        'tuniao-ui/components/tn-grid/tn-grid-create-component':(function(module, exports, __webpack_require__){
+            __webpack_require__('543d')['createComponent'](__webpack_require__("091a"))
+        })
+    },
+    [['tuniao-ui/components/tn-grid/tn-grid-create-component']]
+]);

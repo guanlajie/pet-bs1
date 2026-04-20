@@ -1,0 +1,97 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/search/index",
+    "pages/webview/webview",
+    "pages/media/music",
+    "pages/media/image",
+    "pages/media/video",
+    "pages/user/comment",
+    "pages/article/list",
+    "pages/article/index",
+    "pages/article/details",
+    "pages/notice/list",
+    "pages/notice/details",
+    "pages/user/collect",
+    "pages/pet_items/list",
+    "pages/pet_items/details",
+    "pages/pet_items/table",
+    "pages/pet_items/view",
+    "pages/user/index",
+    "pages/shop/index",
+    "pages/pet_foster/index",
+    "pages/pet_foster/edit",
+    "pages/pet_foster/list",
+    "pages/pet_foster/table",
+    "pages/pet_foster/view",
+    "pages/adoption/index",
+    "pages/user/password",
+    "pages/user/info",
+    "pages/pet_information/list",
+    "pages/pet_information/details",
+    "pages/pet_information/table",
+    "pages/pet_information/view",
+    "pages/pet_information/publish",
+    "pages/pet_information/my_list",
+    "pages/pet_information/my_adoption"
+  ],
+  "subPackages": [
+    {
+      "root": "pagesA",
+      "pages": [
+        "user_center/index"
+      ]
+    },
+    {
+      "root": "pagesB",
+      "pages": [
+        "comment/table",
+        "comment/edit",
+        "comment/view",
+        "account/register",
+        "account/login",
+        "account/forgot"
+      ]
+    },
+    {
+      "root": "pagesC",
+      "pages": [
+        "beauty_wash_appointment/edit",
+        "beauty_wash_appointment/list",
+        "application_for_adoption/edit",
+        "item_purchase/edit",
+        "item_purchase/list",
+        "ordinary_user/table",
+        "ordinary_user/view",
+        "beauty_wash_appointment/table",
+        "beauty_wash_appointment/view",
+        "pet_classification/table",
+        "pet_classification/view",
+        "application_for_adoption/table",
+        "application_for_adoption/view",
+        "item_classification/table",
+        "item_classification/view",
+        "item_purchase/table",
+        "item_purchase/view"
+      ]
+    }
+  ],
+  "window": {
+    "navigationStyle": "custom",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uniapp-ma-template",
+    "navigationBarBackgroundColor": "#fff",
+    "backgroundColor": "#F8F8F8",
+    "backgroundTextStyle": "light"
+  },
+  "lazyCodeLoading": "requiredComponents",
+  "requiredPrivateInfos": [
+    "getLocation"
+  ],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的效果展示"
+    }
+  },
+  "usingComponents": {}
+}

@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "宠物物品列表",
+  "usingComponents": {
+    "tn-nav-bar": "/tuniao-ui/components/tn-nav-bar/tn-nav-bar",
+    "uni-data-select": "/uni_modules/uni-data-select/components/uni-data-select/uni-data-select",
+    "uni-pagination": "/uni_modules/uni-pagination/components/uni-pagination/uni-pagination",
+    "tn-tabbar": "/tuniao-ui/components/tn-tabbar/tn-tabbar",
+    "search": "/components/businessCp/search",
+    "me-dropdown": "/components/me-dropdown/index"
+  }
+}

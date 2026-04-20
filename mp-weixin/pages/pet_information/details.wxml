@@ -1,0 +1,99 @@
+<view class="page_diy_details page_pet_information_details data-v-3755a396" style="{{'padding-top:'+(vuex_custom_bar_height+'px')+';'+('padding-bottom:'+(vuex_safe_area_bottom+'px')+';')}}" id="page_diy_details">
+    <tn-nav-bar vue-id="7ee68f20-1" class="data-v-3755a396" bind:__l="__l" vue-slots="{{['default']}}">宠物信息</tn-nav-bar>
+    <block wx:if="{{$root.m0}}">
+        <view class="warp cover_wrapper data-v-3755a396">
+            <image class="diy_img diy-image data-v-3755a396" src="{{$root.m1}}"></image>
+        </view>
+    </block>
+    <view class="warp info-wrapper data-v-3755a396">
+        <view class="container-fluid data-v-3755a396">
+            <view class="row data-v-3755a396">
+                <block wx:if="{{$root.m2}}">
+                    <view class="info-item field_text data-v-3755a396">
+                        <view class="diy_title data-v-3755a396"><label class="_span data-v-3755a396">宠物名称</label></view>
+                        <view class="diy_field diy_text data-v-3755a396"><label class="_span data-v-3755a396">{{''+obj["pet_name"]+''}}</label></view>
+                    </view>
+                </block>
+                <block wx:if="{{$root.m3}}">
+                    <view class="info-item field_text data-v-3755a396">
+                        <view class="diy_title data-v-3755a396"><label class="_span data-v-3755a396">宠物分类</label></view>
+                        <view class="diy_field diy_text data-v-3755a396"><label class="_span data-v-3755a396">{{''+obj["pet_classification"]+''}}</label></view>
+                    </view>
+                </block>
+                <block wx:if="{{$root.m4}}">
+                    <view class="info-item field_text data-v-3755a396">
+                        <view class="diy_title data-v-3755a396"><label class="_span data-v-3755a396">宠物品种</label></view>
+                        <view class="diy_field diy_text data-v-3755a396"><label class="_span data-v-3755a396">{{''+obj["pet_breed"]+''}}</label></view>
+                    </view>
+                </block>
+                <block wx:if="{{$root.m5}}">
+                    <view class="info-item field_text data-v-3755a396">
+                        <view class="diy_title data-v-3755a396"><label class="_span data-v-3755a396">领养状态</label></view>
+                        <view class="diy_field diy_text data-v-3755a396"><label class="_span data-v-3755a396">{{''+obj["adoption_status"]+''}}</label></view>
+                    </view>
+                </block>
+                <block wx:if="{{$root.m6}}">
+                    <view class="info-item field_text data-v-3755a396">
+                        <view class="diy_title data-v-3755a396"><label class="_span data-v-3755a396">宠物年龄</label></view>
+                        <view class="diy_field diy_text data-v-3755a396"><label class="_span data-v-3755a396">{{''+obj["pet_age"]+''}}</label></view>
+                    </view>
+                </block>
+                <block wx:if="{{$root.m7}}">
+                    <view class="info-item field_text data-v-3755a396">
+                        <view class="diy_title data-v-3755a396"><label class="_span data-v-3755a396">宠物体重</label></view>
+                        <view class="diy_field diy_text data-v-3755a396"><label class="_span data-v-3755a396">{{''+obj["pet_weight"]+''}}</label></view>
+                    </view>
+                </block>
+                <block wx:if="{{$root.m8}}">
+                    <view class="info-item field_text data-v-3755a396">
+                        <view class="diy_title data-v-3755a396"><label class="_span data-v-3755a396">健康状态</label></view>
+                        <view class="diy_field diy_text data-v-3755a396"><label class="_span data-v-3755a396">{{''+obj["health_status"]+''}}</label></view>
+                    </view>
+                </block>
+                <block wx:if="{{$root.m9}}">
+                    <view class="info-item field_text data-v-3755a396">
+                        <view class="diy_title data-v-3755a396"><label class="_span data-v-3755a396">宠物简介</label></view>
+                        <view class="diy_field diy_html data-v-3755a396">
+                            <rich-text class="rich_text data-v-3755a396" nodes="{{obj['pet_profile']}}"></rich-text>
+                        </view>
+                    </view>
+                </block>
+            </view>
+        </view>
+    </view>
+    
+    <view class="kb-row data-v-3755a396">
+        <view class="kb-wrap data-v-3755a396">
+            <block wx:if="{{$root.m10}}">
+                <view data-event-opts="{{[['tap',[['to_form',['/pagesC/application_for_adoption/edit']]]]]}}" class="me-btn data-v-3755a396" bindtap="__e">申请领养</view>
+            </block>
+        </view>
+    </view>
+
+    <view class="recommend-box" wx:if="{{recommendList.length > 0}}" style="margin-top: 20px; padding: 10px; background: #fff;">
+        <view style="font-weight: bold; margin-bottom: 10px; color: #333; border-left: 4px solid #ff7a59; padding-left: 10px;">
+            💖 相似宠物推荐 (智能匹配)
+        </view>
+        <view style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+            <navigator wx:for="{{recommendList}}" wx:key="index" url="/pages/pet_information/details?pet_information_id={{item.pet_information_id}}" style="width: 48%; margin-bottom: 15px; background: #f8f8f8; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05); display: block;">
+                <image src="{{item.pet_pictures}}" mode="aspectFill" style="width: 100%; height: 120px;"></image>
+                <view style="padding: 8px; text-align: center;">
+                    <view style="font-size: 14px; font-weight: bold; color: #333; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">{{item.pet_name}}</view>
+                    <view style="font-size: 12px; color: #888; margin-top: 4px;">{{item.pet_breed}}</view>
+                </view>
+            </navigator>
+        </view>
+    </view>
+    <view style="{{('height: 100rpx')}}" class="data-v-3755a396"></view>
+    
+    <view class="footer data-v-3755a396" style="{{'padding-bottom:'+(vuex_safe_area_bottom+'px')+';'}}">
+        <view class="footer-wrap data-v-3755a396">
+            <view class="more data-v-3755a396">
+                <view data-event-opts="{{[['tap',[['change_collect']]]]}}" class="more-item collect data-v-3755a396" bindtap="__e">
+                    <text class="{{['data-v-3755a396',(true)?'iconfont':'',(true)?'icon-collect':'',(state_collect)?'iconfont--active':'']}}"></text>
+                    <text class="data-v-3755a396">收藏</text>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

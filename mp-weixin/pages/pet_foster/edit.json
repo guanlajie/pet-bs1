@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "宠物寄养",
+  "usingComponents": {
+    "tn-nav-bar": "/tuniao-ui/components/tn-nav-bar/tn-nav-bar",
+    "uni-data-select": "/uni_modules/uni-data-select/components/uni-data-select/uni-data-select",
+    "uni-datetime-picker": "/uni_modules/uni-datetime-picker/components/uni-datetime-picker/uni-datetime-picker",
+    "tn-tabbar": "/tuniao-ui/components/tn-tabbar/tn-tabbar"
+  }
+}

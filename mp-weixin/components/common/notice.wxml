@@ -1,0 +1,1 @@
+<block wx:if="{{$root.g0>0}}"><view class="notice-bar data-v-9e972048"><tn-notice-bar vue-id="d0df6a56-1" list="{{dataList}}" mode="vertical" align="center" fontColor="#FFFFFF" class="data-v-9e972048" bind:__l="__l"></tn-notice-bar></view></block>

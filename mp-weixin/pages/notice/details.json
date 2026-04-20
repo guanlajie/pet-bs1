@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "公告消息",
+  "usingComponents": {
+    "tn-nav-bar": "/tuniao-ui/components/tn-nav-bar/tn-nav-bar",
+    "uni-card": "/uni_modules/uni-card/components/uni-card/uni-card"
+  }
+}

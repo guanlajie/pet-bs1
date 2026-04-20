@@ -1,0 +1,1 @@
+<view class="page_webview data-v-4ec137b4" style="{{'padding-top:'+(vuex_custom_bar_height+'px')+';'}}"><web-view src="{{url}}" class="data-v-4ec137b4"></web-view></view>

@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "基本信息",
+  "usingComponents": {
+    "tn-nav-bar": "/tuniao-ui/components/tn-nav-bar/tn-nav-bar",
+    "tn-list-cell": "/tuniao-ui/components/tn-list-cell/tn-list-cell",
+    "tn-avatar": "/tuniao-ui/components/tn-avatar/tn-avatar",
+    "tn-input": "/tuniao-ui/components/tn-input/tn-input"
+  }
+}

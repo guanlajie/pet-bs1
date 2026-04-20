@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "宠物资讯详情",
+  "usingComponents": {
+    "tn-nav-bar": "/tuniao-ui/components/tn-nav-bar/tn-nav-bar",
+    "uni-card": "/uni_modules/uni-card/components/uni-card/uni-card",
+    "list_article": "/components/diy/list_article",
+    "div_article": "/components/diy/div_article",
+    "list_comment": "/components/diy/list_comment"
+  }
+}

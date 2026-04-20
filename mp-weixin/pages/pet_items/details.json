@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "宠物物品",
+  "usingComponents": {
+    "tn-nav-bar": "/tuniao-ui/components/tn-nav-bar/tn-nav-bar",
+    "list_comment": "/components/diy/list_comment"
+  }
+}
